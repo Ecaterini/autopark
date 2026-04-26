@@ -1,0 +1,53 @@
+.tripsheet-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tripsheet-page h2 {
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.tripsheet-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  width: 380px;
+
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #999;
+  border-radius: 6px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tripsheet-page input,
+.tripsheet-page select {
+  padding: 10px 12px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.tripsheet-page input:focus,
+.tripsheet-page select:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.tripsheet-page button {
+  margin-top: 10px;
+  padding: 12px;
+
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}

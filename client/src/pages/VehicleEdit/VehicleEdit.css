@@ -1,0 +1,49 @@
+.vehicle-page {
+  margin-top: 110px;
+  text-align: center;
+  padding: 20px;
+}
+
+.vehicle-page h2 {
+  margin-bottom: 20px;
+}
+
+.vehicle-page select {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.vehicle-page form {
+  width: 320px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vehicle-page input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.vehicle-page button {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.vehicle-page button:hover {
+  opacity: 0.8;
+}
+@media (max-width: 768px) {
+  .vehicle-page form {
+    width: 100%;
+  }
+
+  .vehicle-page select {
+    width: 100%;
+  }
+}

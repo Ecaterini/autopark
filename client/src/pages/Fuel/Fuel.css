@@ -1,0 +1,30 @@
+.fuel-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
+}
+
+.fuel-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.fuel-page input,
+.fuel-page select {
+  padding: 10px;
+  border: 1px solid #999;
+}
+
+.fuel-page button {
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

@@ -1,0 +1,22 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+}
+
+.login-form input {
+  padding: 8px;
+}
+
+.login-form button {
+  padding: 10px;
+  cursor: pointer;
+}

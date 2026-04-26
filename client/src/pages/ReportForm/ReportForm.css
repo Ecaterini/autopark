@@ -1,0 +1,73 @@
+.report-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.report-card {
+  width: 320px;
+  background: white;
+  border: 1px solid #999;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.report-form label {
+  font-size: 13px;
+  text-align: left;
+}
+
+.report-form input,
+.report-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #999;
+  box-sizing: border-box;
+  border-radius: 6px;
+}
+
+.report-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.report-result {
+  width: 600px;
+}
+
+.report-result table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-result th {
+  background: black;
+  color: white;
+  padding: 8px;
+}
+
+.report-result td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}

@@ -1,0 +1,27 @@
+.writeoff-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
+}
+
+.writeoff-page table {
+  width: 600px;
+  background: white;
+  border-collapse: collapse;
+}
+
+.writeoff-page th,
+.writeoff-page td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: center;
+}
+
+.writeoff-page button {
+  padding: 6px 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

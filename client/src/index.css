@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: linear-gradient(
+    to right,
+    rgb(78, 78, 92),
+    rgba(213, 225, 237, 0.79),
+    rgba(58, 86, 129, 0.65)
+  );
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
